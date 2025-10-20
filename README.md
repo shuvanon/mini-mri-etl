@@ -61,24 +61,30 @@ You will see which DICOM tags were removed, changed, or added during the cleanin
 
 ---
 
-## Typical folder layout
+## Folder Layout
 
 ```
-mri-etl-mini/
-├─ pipeline.py
-├─ deid.py
-├─ preprocess.py
-├─ qc.py
-├─ compare_dicom.py
-├─ compare_same.py
+mini-mri-etl/
+├─ src/
+│   ├─ pipeline.py
+│   ├─ deid.py
+│   ├─ preprocess.py
+│   ├─ qc.py
+│   └─ compare_dicom.py
+│
+├─ data_raw/                # input DICOM studies (original)
+├─ data_cleaned/            # cleaned DICOMs organised by Study/Series/SOP UID
+│
+├─ metadata/
+│   └─ manifest.csv         # audit trail of all processed files
+│
+├─ logs/
+│   └─ pipeline.log         # runtime log of ETL execution
+│
 ├─ requirements.txt
 ├─ README.md
-├─ data_raw/
-├─ data_cleaned/
-├─ metadata/
-│   └─ manifest.csv
-└─ logs/
-    └─ pipeline.log
+└─ LICENSE 
+
 ```
 
 ---

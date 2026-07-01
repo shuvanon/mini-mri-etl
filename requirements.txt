@@ -1,2 +1,6 @@
-pydicom=>3.0
-numpy=>1.26
+# Core runtime dependencies. Prefer `pip install -e ".[all]"` for development.
+# (See pyproject.toml for optional extras: data, dagster, ml, dashboard, dev.)
+pydicom>=3.0
+numpy>=1.26
+pydantic-settings>=2.0
+typer>=0.12
